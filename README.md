@@ -1,14 +1,14 @@
 # AMD Mean-Reversion Backtest
 
-**Created: August 2025**, by a team of three during G-Research work experience.
-Uploaded to GitHub in December 2026, so the commit dates are later than the project.
+**Created: 5-6 August 2025**, by a team of three during G-Research work experience.
+Last edited in February 2026 and uploaded to GitHub in December 2026, so the commit dates are later than the project.
 
 Ranked 1st of 6 teams in the trading-algorithm challenge.
 
 **Strategy:** buys AMD when the price falls well below its 20-day EMA
 (z-score below -1.25) and sells when it returns to the average.
 
-**Results, July 2015 to July 2025**
+**Results of the current version, July 2015 to July 2025**
 
 | | Sharpe | Max drawdown |
 |---|---|---|
