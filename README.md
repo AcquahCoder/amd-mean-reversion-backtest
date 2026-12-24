@@ -1,7 +1,6 @@
 # AMD Mean-Reversion Backtest
 
 **Created: 5-6 August 2025**, by a team of three during G-Research work experience.
-Last edited in February 2026 and uploaded to GitHub in December 2026, so the commit dates are later than the project.
 
 Ranked 1st of 6 teams in the trading-algorithm challenge.
 
